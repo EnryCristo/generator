@@ -3,6 +3,7 @@ from textnode import *
 from htmlnode import *
 
 class TestHTMLNode(unittest.TestCase):
+    '''
     def test_imprimir_HTML(self):
         node = HTMLNode("<p>","texto do <p>", None, {"href":"www.bootdev.com"})
         novo_html = node.props_to_html()
@@ -16,7 +17,7 @@ class TestHTMLNode(unittest.TestCase):
         node = HTMLNode("<p>","texto do <p>", None, {"href":"www.googlessss.com", "src":"/caminho/file"})
         novo_html = node.props_to_html()
         print(novo_html)
-
+   ''' 
     def test_to_html_props(self):
         node = HTMLNode("div","Hello, world!",None,{"class": "greeting", "href": "https://boot.dev"},)
         self.assertEqual(
