@@ -1,6 +1,6 @@
 import unittest
-from parentnode import *
-from leafnode import *
+
+from htmlnode import *
 
 class TestParentNode(unittest.TestCase):
 
